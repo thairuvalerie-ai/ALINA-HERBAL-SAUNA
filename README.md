@@ -1,2 +1,7 @@
-# ALINA-HERBAL-SAUNA
-Digital hub for Alina Herbal Sauna, managing wellness service resources, schedules, herbal blend guides, and web/app assets.
+# ALINA Herbal Sauna & Steam Bath
+
+Responsive website for ALINA Herbal Sauna & Steam Bath, featuring its services and prices, sauna herbs, refreshments, contact details, and Ngong location.
+
+## Preview
+
+Open `index.html` in a browser. The site uses local images from `assets/`.
