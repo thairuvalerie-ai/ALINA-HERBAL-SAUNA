@@ -6,6 +6,10 @@ Responsive website for ALINA Herbal Sauna & Steam Bath, featuring its services a
 
 Run `npm run dev` and open `http://127.0.0.1:8080` to preview the site. The development server uses Node.js built-ins, serves only on localhost, and requires no package installation. Set the `PORT` environment variable to use a different port. The site uses local images from `assets/`.
 
+## HostAfrica/cPanel
+
+Upload `index.html`, `assets/`, `database.js`, `supabase-config.js`, and `.htaccess` to `public_html`. The site is static and does not need Node.js on the hosting account. The Apache rules disable directory listings and block development files and the unrelated `images/` folder; keep `images/.htaccess` if uploading that folder. Do not upload `.git/` or `.vscode/`.
+
 ## Connect Supabase
 
 1. Create a Supabase project.
