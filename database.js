@@ -8,6 +8,7 @@
 
   function showDatabaseStatus(message) {
     databaseStatus.textContent = message;
+    databaseStatus.hidden = !message;
   }
 
   function getDatabaseUrl() {
@@ -193,7 +194,7 @@
 
     showDatabaseStatus(errors.length
       ? `Some live ${errors.join(", ")} could not be loaded. The website's saved content is still shown.`
-      : "Services, FAQs, and business details are connected to the database.");
+      : "");
   }
 
   function setDateMinimum() {
