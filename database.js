@@ -4,6 +4,14 @@
   const inquiryForm = document.getElementById("inquiry-form");
   const inquiryStatus = document.getElementById("inquiry-status");
   const serviceSelect = document.getElementById("inquiry-service");
+  const businessStatus = document.getElementById("business-status");
+  const businessTimeFormatter = new Intl.DateTimeFormat("en-US", {
+    timeZone: "Africa/Nairobi",
+    weekday: "short",
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23"
+  });
   let whatsappPhone = "254183653506";
 
   function showDatabaseStatus(message) {
@@ -141,6 +149,19 @@
     });
   }
 
+  function updateBusinessStatus() {
+    const parts = businessTimeFormatter.formatToParts(new Date());
+    const getPart = (type) => parts.find((part) => part.type === type).value;
+    const weekday = getPart("weekday");
+    const currentMinutes = Number(getPart("hour")) * 60 + Number(getPart("minute"));
+    const closingMinutes = weekday === "Sat" ? 19 * 60 : 21 * 60;
+    const isOpen = currentMinutes >= 7 * 60 && currentMinutes < closingMinutes;
+
+    businessStatus.textContent = isOpen ? "Open now" : "Closed now";
+    businessStatus.classList.toggle("is-open", isOpen);
+    businessStatus.classList.toggle("is-closed", !isOpen);
+  }
+
   async function loadContent(baseUrl) {
     const results = await Promise.allSettled([
       requestTable(baseUrl, "services", "select=category,service_name,price_label,inquire_only&is_active=eq.true&order=display_order.asc"),
@@ -224,6 +245,8 @@
     inquiryStatus.textContent = "WhatsApp opened. Review your message and tap Send to contact ALINA.";
   }
 
+  updateBusinessStatus();
+  window.setInterval(updateBusinessStatus, 60 * 1000);
   setDateMinimum();
   inquiryForm.addEventListener("submit", sendInquiryToWhatsApp);
 

@@ -300,6 +300,9 @@
     .detail span { display: block; margin-bottom: 7px; color: var(--moss); font-size: 11px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
     .detail strong { font-family: var(--serif); font-size: 17px; font-weight: 400; }
     #business-hours { white-space: pre-line; }
+    .detail .business-status { display: inline-flex; align-items: center; gap: 7px; margin: 12px 0 0; color: #747a70; font-family: var(--sans); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .detail .business-status::before { width: 8px; height: 8px; border-radius: 50%; background: currentColor; content: ""; }
+    .detail .business-status.is-open { color: #167044; }
     .detail .map-link { display: inline-flex; margin-top: 10px; color: var(--forest); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .inquiry { padding: 34px; background: var(--cream); }
     .inquiry h3 { margin-bottom: 8px; font-size: 28px; }
@@ -711,6 +714,7 @@
             <div class="detail">
               <span>Opening hours</span>
               <strong id="business-hours">Monday–Friday: 7:00 am–9:00 pm<br>Saturday: 7:00 am–7:00 pm<br>Sunday: 7:00 am–9:00 pm</strong>
+              <span class="business-status" id="business-status" role="status" aria-live="polite"></span>
             </div>
             <div class="detail">
               <span>Reservations</span>
