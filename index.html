@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#18251c">
+  <meta name="theme-color" content="#123b27">
   <meta name="description" content="Visit ALINA in Ngong for herbal sauna, steam bath, massage, body scrubs, facials, natural honey and more. Through nature, GOD heals.">
   <title>ALINA — Herbal Sauna &amp; Steam Bath</title>
   <link rel="icon" href="assets/alina-logo.jpeg" type="image/jpeg">
@@ -13,13 +13,13 @@
   <style>
     :root {
       color-scheme: light;
-      --ink: #18251c;
-      --forest: #293d30;
-      --moss: #657660;
-      --cream: #f5f2e9;
-      --paper: #fbfaf6;
-      --sand: #e7e1d3;
-      --gold: #c3a778;
+      --ink: #123b27;
+      --forest: #1f5a3a;
+      --moss: #6c9274;
+      --cream: #edf5ef;
+      --paper: #ffffff;
+      --sand: #d8e7dc;
+      --gold: #78a986;
       --serif: "Playfair Display", Georgia, serif;
       --sans: "DM Sans", Arial, sans-serif;
     }
@@ -43,7 +43,7 @@
       gap: 11px;
       margin: 0 0 18px;
       color: var(--moss);
-      font-size: 10px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: .22em;
       text-transform: uppercase;
@@ -62,7 +62,7 @@
       border: 1px solid var(--ink);
       background: var(--ink);
       color: white;
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 700;
       letter-spacing: .12em;
       text-transform: uppercase;
@@ -113,10 +113,10 @@
       background: white;
       object-fit: cover;
     }
-    .brand-name { font-size: 11px; font-weight: 700; letter-spacing: .17em; line-height: 1.5; }
-    .brand-name span { display: block; font-size: 8px; font-weight: 500; letter-spacing: .2em; opacity: .8; }
+    .brand-name { font-size: 13px; font-weight: 700; letter-spacing: .17em; line-height: 1.5; }
+    .brand-name span { display: block; font-size: 9px; font-weight: 500; letter-spacing: .2em; opacity: .85; }
     .nav-links { display: flex; align-items: center; gap: clamp(18px, 3vw, 40px); }
-    .nav-links a:not(.button) { font-size: 10px; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
+    .nav-links a:not(.button) { font-size: 12px; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
     .nav-links a:not(.button):hover { color: #e3cda9; }
     .nav .button { min-height: 43px; padding: 0 18px; font-size: 9px; }
     .menu-toggle { display: none; }
@@ -152,8 +152,8 @@
     .hero-content { position: relative; z-index: 2; width: min(1180px, calc(100% - 48px)); margin: 72px auto 0; }
     .hero .eyebrow { color: #e3cda9; }
     .hero h1 { max-width: 700px; margin-bottom: 20px; font-size: clamp(58px, 8.5vw, 108px); line-height: .99; letter-spacing: -.055em; }
-    .hero h1 em { color: #d7c09a; font-weight: 400; }
-    .hero-copy { max-width: 450px; margin-bottom: 31px; color: rgba(255,255,255,.82); font-size: 14px; line-height: 1.85; }
+    .hero h1 em { color: #b9d7bd; font-weight: 400; }
+    .hero-copy { max-width: 520px; margin-bottom: 31px; color: rgba(255,255,255,.88); font-size: 16px; line-height: 1.75; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
     .hero-note { position: absolute; right: 24px; bottom: 38px; z-index: 2; color: rgba(255,255,255,.8); font-size: 9px; letter-spacing: .17em; text-transform: uppercase; writing-mode: vertical-rl; }
     .scroll-cue { position: absolute; bottom: 35px; left: max(24px, calc((100% - 1180px) / 2)); z-index: 2; display: flex; align-items: center; gap: 13px; color: rgba(255,255,255,.74); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; }
@@ -168,8 +168,8 @@
     .intro { padding: 118px 0 112px; }
     .intro-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(48px, 9vw, 132px); }
     .intro-copy { max-width: 440px; }
-    .intro-copy p:not(.eyebrow) { color: #667064; font-size: 13px; line-height: 1.95; }
-    .text-link { display: inline-flex; align-items: center; gap: 13px; margin-top: 13px; padding-bottom: 7px; border-bottom: 1px solid var(--gold); font-size: 10px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .intro-copy p:not(.eyebrow) { color: #667064; font-size: 15px; line-height: 1.85; }
+    .text-link { display: inline-flex; align-items: center; gap: 13px; margin-top: 13px; padding-bottom: 7px; border-bottom: 1px solid var(--gold); font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
     .intro-visual { position: relative; padding: 0 0 32px 32px; }
     .intro-visual::before { position: absolute; top: 32px; right: 32px; bottom: 0; left: 0; border: 1px solid var(--gold); content: ""; }
     .intro-visual img { position: relative; height: 420px; object-position: center top; }
@@ -177,7 +177,7 @@
     .about-products { margin-top: 96px; padding-top: 88px; border-top: 1px solid var(--sand); }
     .about-products-grid { display: grid; grid-template-columns: .9fr 1.1fr; align-items: center; gap: clamp(48px, 8vw, 110px); }
     .about-products-copy { max-width: 470px; }
-    .about-products-copy p:not(.eyebrow) { color: #697267; font-size: 13px; line-height: 1.9; }
+    .about-products-copy p:not(.eyebrow) { color: #697267; font-size: 15px; line-height: 1.85; }
     .product-care-note { margin-top: 20px; padding-left: 15px; border-left: 2px solid var(--gold); color: #697267; font-size: 10px !important; }
     .product-gallery { display: grid; height: 470px; grid-template-columns: 1.05fr .95fr; grid-template-rows: 1fr 1fr; gap: 12px; }
     .product-gallery img { height: 100%; min-height: 0; }
@@ -186,41 +186,56 @@
     .rituals { padding: 102px 0 112px; background: var(--cream); }
     .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 45px; }
     .section-heading h2 { max-width: 510px; margin-bottom: 0; }
-    .section-heading > p { max-width: 310px; margin-bottom: 5px; color: #6a7369; font-size: 12px; line-height: 1.8; }
+    .section-heading > p { max-width: 350px; margin-bottom: 5px; color: #6a7369; font-size: 14px; line-height: 1.75; }
     .ritual-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
     .ritual-card { min-height: 402px; display: flex; flex-direction: column; justify-content: end; padding: 27px; background-position: center; background-size: cover; color: white; isolation: isolate; position: relative; overflow: hidden; }
     .ritual-card::before { position: absolute; z-index: -1; inset: 0; background: linear-gradient(0deg, rgba(13,23,17,.8), transparent 75%); content: ""; transition: opacity .25s; }
     .ritual-card:hover::before { opacity: .78; }
     .ritual-card:nth-child(1) { background-image: url("assets/sauna.jpeg"); }
     .ritual-card:nth-child(2) { background-image: url("assets/herbs.jpeg"); }
-    .ritual-card:nth-child(3) { background-image: linear-gradient(145deg, #71816d, #293d30); }
+    .ritual-card:nth-child(3) { background-image: linear-gradient(145deg, #76a47f, #123b27); }
     .ritual-number { position: absolute; top: 22px; left: 25px; color: rgba(255,255,255,.85); font-family: var(--serif); font-size: 16px; }
     .ritual-card h3 { margin-bottom: 9px; font-size: 29px; }
-    .ritual-card p { max-width: 260px; margin-bottom: 0; color: rgba(255,255,255,.8); font-size: 11px; line-height: 1.7; }
+    .ritual-card p { max-width: 280px; margin-bottom: 0; color: rgba(255,255,255,.88); font-size: 13px; line-height: 1.65; }
 
     .services { padding: 104px 0 112px; background: #fff; }
-    .service-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-    .service-group { padding: 25px 27px 14px; background: var(--paper); }
-    .service-group-photo { width: calc(100% + 54px); height: 185px; margin: -25px -27px 18px; object-fit: cover; }
+    .service-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .service-grid > section:nth-child(1) { order: 1; }
+    .service-grid > section:nth-child(2) { order: 2; }
+    .service-grid > section:nth-child(3) { order: 3; }
+    .service-grid > section:nth-child(4) { order: 4; }
+    .service-group { display: grid; grid-template-columns: 1fr 1fr; min-height: 330px; align-items: stretch; overflow: hidden; border: 1px solid var(--sand); background: var(--paper); }
+    .service-group:nth-child(even) .service-copy { order: 1; }
+    .service-group:nth-child(even) .service-media { order: 2; }
+    .service-copy { padding: 28px 30px 18px; background: #fff; }
+    .service-group:nth-child(even) .service-copy { background: var(--forest); color: #fff; }
+    .service-group:nth-child(even) .service-copy h3,
+    .service-group:nth-child(even) .service-copy strong { color: #fff; }
+    .service-group:nth-child(even) .service-copy .service-item { border-color: rgba(255,255,255,.25); }
+    .service-group:nth-child(even) .service-copy .service-item span,
+    .service-group:nth-child(even) .service-copy .enquire-link { color: #dcecdf; }
+    .service-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-height: 330px; padding: 8px; background: var(--cream); }
+    .service-media img { height: 100%; min-height: 220px; }
+    .service-media--single { grid-template-columns: 1fr; }
     .service-group h3 { margin-bottom: 9px; font-size: 25px; }
     .service-detail-photo { display: block; width: 220px; max-width: 100%; height: 300px; margin: 14px auto 18px; object-fit: cover; }
     .service-detail-photo--landscape { width: 100%; max-width: 360px; height: 220px; }
     .service-item { display: flex; justify-content: space-between; gap: 18px; padding: 15px 0; border-top: 1px solid var(--sand); }
-    .service-item strong { font-size: 12px; font-weight: 600; }
-    .service-item span { flex: 0 0 auto; color: var(--forest); font-family: var(--serif); font-size: 16px; }
-    .service-item .enquire-link { flex: 0 0 auto; color: var(--forest); font-size: 9px; font-weight: 700; letter-spacing: .06em; text-align: right; text-transform: uppercase; }
-    .service-note { margin: 24px 0 0; color: #697267; font-size: 10px; line-height: 1.7; }
+    .service-item strong { font-size: 14px; font-weight: 600; }
+    .service-item span { flex: 0 0 auto; color: var(--forest); font-family: var(--serif); font-size: 18px; }
+    .service-item .enquire-link { flex: 0 0 auto; color: var(--forest); font-size: 11px; font-weight: 700; letter-spacing: .06em; text-align: right; text-transform: uppercase; }
+    .service-note { margin: 24px 0 0; color: #697267; font-size: 12px; line-height: 1.7; }
     .after-sauna { margin-top: 54px; padding: 34px; background: var(--cream); }
     .after-sauna-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
     .after-sauna-heading h3 { margin: 0; font-size: 32px; }
-    .after-sauna-heading p { max-width: 330px; margin: 0; color: #697267; font-size: 11px; line-height: 1.7; }
+    .after-sauna-heading p { max-width: 330px; margin: 0; color: #697267; font-size: 13px; line-height: 1.7; }
     .refreshment-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .refreshment-card { display: grid; grid-template-rows: auto 380px 1fr; align-content: start; gap: 13px; padding: 20px; background: var(--paper); }
     .refreshment-card h4 { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 400; }
     .refreshment-photo { width: 100%; max-width: 300px; height: 380px; justify-self: center; object-fit: cover; }
     .refreshment-card-footer { display: flex; align-items: end; justify-content: space-between; gap: 18px; }
-    .refreshment-card p { margin: 0; color: #697267; font-size: 10px; line-height: 1.6; }
-    .refreshment-card a { flex: 0 0 auto; color: var(--forest); font-size: 9px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+    .refreshment-card p { margin: 0; color: #697267; font-size: 12px; line-height: 1.65; }
+    .refreshment-card a { flex: 0 0 auto; color: var(--forest); font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 
     .herbs { padding: 110px 0; }
     .herbs-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(48px, 9vw, 120px); }
@@ -229,23 +244,23 @@
     .herbs-photo img { position: relative; height: 480px; }
     .herbs-caption { position: absolute; right: -12px; bottom: 0; padding: 12px 18px; background: var(--paper); color: var(--moss); font-family: var(--serif); font-size: 14px; font-style: italic; }
     .herbs-copy { max-width: 470px; }
-    .herbs-copy p:not(.eyebrow) { color: #697267; font-size: 13px; line-height: 1.9; }
+    .herbs-copy p:not(.eyebrow) { color: #697267; font-size: 15px; line-height: 1.85; }
     .herb-note { margin-top: 27px; padding: 18px 20px; border-left: 2px solid var(--gold); background: var(--cream); color: var(--forest); font-family: var(--serif); font-size: 16px; line-height: 1.6; }
-    .honey-note { display: grid; grid-template-columns: 94px 1fr auto; align-items: center; gap: 22px; margin-top: 18px; padding: 18px 20px; background: #f3ead4; }
+    .honey-note { display: grid; grid-template-columns: 94px 1fr auto; align-items: center; gap: 22px; margin-top: 18px; padding: 18px 20px; border: 1px solid var(--sand); background: var(--cream); }
     .honey-photo { width: 94px; height: 94px; border-radius: 50%; object-fit: cover; }
     .honey-note .eyebrow { margin-bottom: 7px; }
     .honey-note h3 { margin-bottom: 6px; font-size: 24px; }
-    .honey-note p { margin: 0; color: #697267; font-size: 11px; line-height: 1.7; }
+    .honey-note p { margin: 0; color: #697267; font-size: 13px; line-height: 1.7; }
     .honey-note .text-link { flex: 0 0 auto; margin: 0; }
 
     .experience { padding: 100px 0 108px; background: var(--cream); }
     .experience-heading { max-width: 620px; margin-bottom: 42px; }
-    .experience-heading > p:last-child { max-width: 470px; margin: 0; color: #697267; font-size: 13px; line-height: 1.85; }
+    .experience-heading > p:last-child { max-width: 470px; margin: 0; color: #697267; font-size: 15px; line-height: 1.85; }
     .process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .process-card { min-height: 235px; padding: 26px; background: var(--paper); }
     .process-number { display: block; margin-bottom: 36px; color: var(--moss); font-family: var(--serif); font-size: 17px; }
     .process-card h3 { margin-bottom: 10px; font-size: 25px; }
-    .process-card p { max-width: 290px; margin: 0; color: #697267; font-size: 11px; line-height: 1.8; }
+    .process-card p { max-width: 290px; margin: 0; color: #697267; font-size: 13px; line-height: 1.75; }
 
     .quote-band { padding: 83px 24px; background: var(--forest); color: white; text-align: center; }
     .quote-band .eyebrow { justify-content: center; color: #d9c39d; }
@@ -255,39 +270,51 @@
     .faq { padding: 106px 0; background: #fff; }
     .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(40px, 8vw, 110px); }
     .faq-intro { max-width: 380px; }
-    .faq-intro > p:last-child { color: #697267; font-size: 13px; line-height: 1.85; }
+    .faq-intro > p:last-child { color: #697267; font-size: 15px; line-height: 1.85; }
     .faq-list details { border-top: 1px solid var(--sand); }
     .faq-list details:last-child { border-bottom: 1px solid var(--sand); }
     .faq-list summary { position: relative; padding: 19px 35px 19px 0; cursor: pointer; font-family: var(--serif); font-size: 19px; list-style: none; }
     .faq-list summary::-webkit-details-marker { display: none; }
     .faq-list summary::after { position: absolute; right: 4px; color: var(--moss); content: "+"; font-family: var(--sans); font-size: 19px; }
     .faq-list details[open] summary::after { content: "−"; }
-    .faq-list details p { max-width: 590px; margin: -3px 35px 20px 0; color: #697267; font-size: 12px; line-height: 1.8; }
+    .faq-list details p { max-width: 590px; margin: -3px 35px 20px 0; color: #697267; font-size: 14px; line-height: 1.75; }
 
     .visit { padding: 112px 0; }
     .visit-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(48px, 9vw, 120px); }
-    .visit-copy p:not(.eyebrow) { max-width: 400px; color: #697267; font-size: 13px; line-height: 1.9; }
+    .visit-copy p:not(.eyebrow) { max-width: 400px; color: #697267; font-size: 15px; line-height: 1.85; }
     .visit-details { margin-top: 35px; }
     .detail { padding: 17px 0; border-top: 1px solid var(--sand); }
-    .detail span { display: block; margin-bottom: 7px; color: var(--moss); font-size: 9px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+    .detail span { display: block; margin-bottom: 7px; color: var(--moss); font-size: 11px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
     .detail strong { font-family: var(--serif); font-size: 17px; font-weight: 400; }
-    .detail .map-link { display: inline-flex; margin-top: 10px; color: var(--forest); font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    #business-hours { white-space: pre-line; }
+    .detail .map-link { display: inline-flex; margin-top: 10px; color: var(--forest); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .inquiry { padding: 34px; background: var(--cream); }
     .inquiry h3 { margin-bottom: 8px; font-size: 28px; }
-    .inquiry > p { margin-bottom: 24px; color: #697267; font-size: 11px; line-height: 1.7; }
+    .inquiry > p { margin-bottom: 24px; color: #697267; font-size: 13px; line-height: 1.7; }
     .inquiry .button { width: 100%; }
-    .form-note { margin: 13px 0 0; color: #788073; font-size: 10px; line-height: 1.6; }
+    .form-note { margin: 13px 0 0; color: #788073; font-size: 12px; line-height: 1.6; }
+    .database-status { margin: 0 0 22px; padding: 12px 14px; border-left: 2px solid var(--gold); background: rgba(255,255,255,.55); color: #53604f; font-size: 13px; line-height: 1.6; }
+    .inquiry-form { display: grid; gap: 15px; }
+    .inquiry-form label { display: grid; gap: 7px; color: var(--forest); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+    .inquiry-form input, .inquiry-form select, .inquiry-form textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--sand); border-radius: 0; background: var(--paper); color: var(--ink); font: 14px var(--sans); }
+    .inquiry-form textarea { min-height: 104px; resize: vertical; }
+    .inquiry-form input:focus, .inquiry-form select:focus, .inquiry-form textarea:focus { outline: 2px solid var(--moss); outline-offset: 2px; }
+    .inquiry-form button:disabled { cursor: not-allowed; opacity: .6; transform: none; }
+    .inquiry-status { min-height: 1em; margin: 0 !important; color: var(--forest) !important; }
+    .service-items { display: grid; }
+    .service-item--database { align-items: center; }
+    .service-item--database a { flex: 0 0 auto; color: var(--forest); font-size: 9px; font-weight: 700; letter-spacing: .06em; text-align: right; text-transform: uppercase; }
 
     footer { padding: 34px 0; background: #18251c; color: white; }
     .footer-row { display: flex; align-items: center; justify-content: space-between; gap: 25px; }
-    .footer-row p { margin: 0; color: rgba(255,255,255,.63); font-size: 9px; letter-spacing: .08em; }
+    .footer-row p { margin: 0; color: rgba(255,255,255,.75); font-size: 11px; letter-spacing: .08em; }
     .footer-brand { width: 60px; height: 60px; border-radius: 50%; background: white; object-fit: cover; }
-    .footer-link { color: #e3cda9; font-size: 9px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+    .footer-link { color: #e3cda9; font-size: 11px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
 
     @media (max-width: 1100px) {
       .nav { gap: 16px; }
       .nav-links { gap: clamp(12px, 1.5vw, 16px); }
-      .nav-links a:not(.button) { font-size: 9px; letter-spacing: .07em; }
+      .nav-links a:not(.button) { font-size: 11px; letter-spacing: .07em; }
       .nav .button { display: none; }
     }
 
@@ -321,6 +348,12 @@
       .ritual-grid { grid-template-columns: 1fr; }
       .ritual-card { min-height: 310px; }
       .service-grid { grid-template-columns: 1fr; }
+      .service-group { grid-template-columns: 1fr; min-height: auto; }
+      .service-group:nth-child(even) .service-copy { order: 2; }
+      .service-group:nth-child(even) .service-media { order: 1; }
+      .service-copy { padding: 24px 22px 16px; }
+      .service-media { min-height: 260px; }
+      .service-media img { min-height: 250px; }
       .after-sauna { padding: 25px 20px; }
       .after-sauna-heading { align-items: flex-start; flex-direction: column; }
       .refreshment-grid { grid-template-columns: 1fr; }
@@ -463,46 +496,60 @@
         </div>
         <div class="service-grid">
           <section class="service-group" aria-labelledby="sauna-prices">
-            <img class="service-group-photo" src="assets/sauna.jpeg" alt="A guest enjoying a sauna session">
-            <h3 id="sauna-prices">Sauna &amp; steam</h3>
-            <div class="service-item"><strong>Sauna session</strong><span>KSh 300</span></div>
-            <div class="service-item"><strong>Steam bath</strong><span>KSh 400</span></div>
+            <div class="service-media service-media--single">
+              <img src="assets/sauna.jpeg" alt="A guest enjoying a sauna session">
+            </div>
+            <div class="service-copy">
+              <h3 id="sauna-prices">Sauna &amp; steam</h3>
+              <div class="service-items" data-service-list="sauna">
+                <div class="service-item" data-service="sauna-session"><strong>Sauna session</strong><span>KSh 300</span></div>
+                <div class="service-item" data-service="steam-bath"><strong>Steam bath</strong><span>KSh 400</span></div>
+              </div>
+            </div>
           </section>
           <section class="service-group" aria-labelledby="massage-prices">
-            <img class="service-group-photo" src="assets/relaxation.jpeg" alt="A relaxing foot massage at ALINA">
-            <h3 id="massage-prices">Massage</h3>
-            <div class="service-item"><strong>Swedish massage</strong><span>KSh 1,500</span></div>
-            <div class="service-item"><strong>Back massage</strong><span>KSh 500</span></div>
-            <img class="service-detail-photo" src="assets/back-massage.jpg" alt="Oil being poured onto a guest's back before a massage">
-            <div class="service-item"><strong>Leg massage</strong><span>KSh 500</span></div>
-            <img class="service-detail-photo service-detail-photo--landscape" src="assets/leg-massage.jpg" alt="A therapist massaging a guest's legs">
+            <div class="service-copy">
+              <h3 id="massage-prices">Massage</h3>
+              <div class="service-items" data-service-list="massage">
+                <div class="service-item" data-service="swedish-massage"><strong>Swedish massage</strong><span>KSh 1,500</span></div>
+                <div class="service-item" data-service="back-massage"><strong>Back massage</strong><span>KSh 500</span></div>
+                <div class="service-item" data-service="leg-massage"><strong>Leg massage</strong><span>KSh 500</span></div>
+              </div>
+            </div>
+            <div class="service-media">
+              <img src="assets/back-massage.jpg" alt="Oil being poured onto a guest's back before a massage">
+              <img src="assets/leg-massage.jpg" alt="A therapist massaging a guest's legs">
+            </div>
           </section>
           <section class="service-group" aria-labelledby="body-prices">
-            <h3 id="body-prices">Body treatments</h3>
-            <img class="service-detail-photo" src="assets/body-treatment.jpg" alt="A therapist performs a massage using oils">
-            <div class="service-item"><strong>Body scrub</strong><span>KSh 1,200</span></div>
-            <img class="service-detail-photo" src="assets/body-scrub.jpg" alt="A sugar scrub being applied to skin">
-            <div class="service-item"><strong>Herbal wrap</strong><span>KSh 2,000</span></div>
-            <img class="service-detail-photo" src="assets/herbal-wrap.jpg" alt="A back treatment with scrub and cloth">
-            <div class="service-item"><strong>Detox</strong><span>KSh 1,500</span></div>
-            <img class="service-detail-photo" src="assets/detox.jpg" alt="A cucumber, citrus and mint detox drink">
+            <div class="service-media">
+              <img src="assets/body-scrub.jpg" alt="A sugar scrub being applied to skin">
+              <img src="assets/herbal-wrap.jpg" alt="A back treatment with scrub and cloth">
+              <img src="assets/detox.jpg" alt="A cucumber, citrus and mint detox drink">
+              <img src="assets/body-treatment.jpg" alt="A therapist performs a massage using oils">
+            </div>
+            <div class="service-copy">
+              <h3 id="body-prices">Body treatments</h3>
+              <div class="service-items" data-service-list="body">
+                <div class="service-item" data-service="body-scrub"><strong>Body scrub</strong><span>KSh 1,200</span></div>
+                <div class="service-item" data-service="herbal-wrap"><strong>Herbal wrap</strong><span>KSh 2,000</span></div>
+                <div class="service-item" data-service="detox"><strong>Detox</strong><span>KSh 1,500</span></div>
+              </div>
+            </div>
           </section>
           <section class="service-group" aria-labelledby="care-prices">
-            <h3 id="care-prices">Personal care &amp; checks</h3>
-            <div class="service-item"><strong>Facial treatment</strong><span>KSh 1,500</span></div>
-            <img class="service-detail-photo" src="assets/facial-treatment.jpg" alt="A facial cleansing treatment in progress">
-            <div class="service-item">
-              <strong>Pedicure</strong>
-              <a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20pedicure." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a>
+            <div class="service-copy">
+              <h3 id="care-prices">Personal care &amp; checks</h3>
+              <div class="service-items" data-service-list="care">
+                <div class="service-item" data-service="facial-treatment"><strong>Facial treatment</strong><span>KSh 1,500</span></div>
+                <div class="service-item" data-service="pedicure"><strong>Pedicure</strong><a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20pedicure." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div>
+                <div class="service-item" data-service="blood-pressure-check"><strong>Blood pressure check</strong><a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20pressure%20check." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div>
+                <div class="service-item" data-service="blood-sugar-measurement"><strong>Blood sugar measurement</strong><a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20sugar%20measurement." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div>
+              </div>
             </div>
-            <img class="service-detail-photo" src="assets/pedicure.jpg" alt="A technician providing a pedicure">
-            <div class="service-item">
-              <strong>Blood pressure check</strong>
-              <a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20pressure%20check." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a>
-            </div>
-            <div class="service-item">
-              <strong>Blood sugar measurement</strong>
-              <a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20sugar%20measurement." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a>
+            <div class="service-media">
+              <img src="assets/facial-treatment.jpg" alt="A facial cleansing treatment in progress">
+              <img src="assets/pedicure.jpg" alt="A technician providing a pedicure">
             </div>
           </section>
         </div>
@@ -604,22 +651,24 @@
           <p>Every visit is a little different. If you can’t find what you need here, get in touch and we’ll be happy to help.</p>
         </div>
         <div class="faq-list">
-          <details>
-            <summary>Which herbs do you use?</summary>
-            <p>The fresh herbs shown on this page are the ones we use in our herbal sauna ritual. Contact us if you would like more details before visiting.</p>
-          </details>
-          <details>
-            <summary>Should I book ahead?</summary>
-            <p>Please contact ALINA to check current availability and arrange your visit. We’ll confirm the details with you directly.</p>
-          </details>
-          <details>
-            <summary>What should I bring?</summary>
-            <p>Get in touch before your visit and we’ll let you know what to bring and what to expect at the venue.</p>
-          </details>
-          <details>
-            <summary>Is sauna or steam suitable for everyone?</summary>
-            <p>Heat and steam may not be suitable for everyone. If you are pregnant or have a health concern, speak with a qualified healthcare professional before using the sauna or steam bath.</p>
-          </details>
+          <div class="faq-list-items" data-faq-list>
+            <details>
+              <summary>Which herbs do you use?</summary>
+              <p>The fresh herbs shown on this page are the ones we use in our herbal sauna ritual. Contact us if you would like more details before visiting.</p>
+            </details>
+            <details>
+              <summary>Should I book ahead?</summary>
+              <p>Please contact ALINA to check current availability and arrange your visit. We’ll confirm the details with you directly.</p>
+            </details>
+            <details>
+              <summary>What should I bring?</summary>
+              <p>Get in touch before your visit and we’ll let you know what to bring and what to expect at the venue.</p>
+            </details>
+            <details>
+              <summary>Is sauna or steam suitable for everyone?</summary>
+              <p>Heat and steam may not be suitable for everyone. If you are pregnant or have a health concern, speak with a qualified healthcare professional before using the sauna or steam bath.</p>
+            </details>
+          </div>
         </div>
       </div>
     </section>
@@ -633,12 +682,12 @@
           <div class="visit-details">
             <div class="detail">
               <span>Location</span>
-              <strong>Ngong, opposite BE Energy petrol station</strong>
-              <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=BE+Energy+Petrol+Station+Ngong" target="_blank" rel="noopener noreferrer">Open map for directions ↗</a>
+              <strong id="business-location">Ngong, opposite BE Energy petrol station</strong>
+              <a class="map-link" id="business-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=BE+Energy+Petrol+Station+Ngong" target="_blank" rel="noopener noreferrer">Open map for directions ↗</a>
             </div>
             <div class="detail">
               <span>Opening hours</span>
-              <strong>Monday–Friday: 7:00 am–9:00 pm<br>Saturday: 7:00 am–7:00 pm</strong>
+              <strong id="business-hours">Monday–Friday: 7:00 am–9:00 pm<br>Saturday: 7:00 am–7:00 pm</strong>
             </div>
             <div class="detail">
               <span>Reservations</span>
@@ -648,9 +697,31 @@
         </div>
         <div class="inquiry">
           <h3>Book or ask a question</h3>
-          <p>Message ALINA directly to book a service, check availability, or ask about prices.</p>
-          <a class="button" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20I%27d%20like%20to%20book%20a%20service." target="_blank" rel="noopener noreferrer">Chat with us on WhatsApp <span class="arrow">↗</span></a>
-          <p class="form-note">WhatsApp: +254 183 653 506</p>
+          <p>Send us a booking request or question. We’ll contact you to confirm availability and details.</p>
+          <p class="database-status" id="database-status" role="status" aria-live="polite"></p>
+          <form class="inquiry-form" id="inquiry-form">
+            <label for="inquiry-name">Your name
+              <input id="inquiry-name" name="customerName" autocomplete="name" maxlength="100" required>
+            </label>
+            <label for="inquiry-phone">Phone number
+              <input id="inquiry-phone" name="phone" type="tel" autocomplete="tel" maxlength="30" required>
+            </label>
+            <label for="inquiry-service">Service or question
+              <select id="inquiry-service" name="service" required>
+                <option value="">Choose a service</option>
+                <option value="General question">General question</option>
+              </select>
+            </label>
+            <label for="inquiry-date">Preferred visit date (optional)
+              <input id="inquiry-date" name="preferredDate" type="date">
+            </label>
+            <label for="inquiry-message">Message
+              <textarea id="inquiry-message" name="message" minlength="5" maxlength="2000" required></textarea>
+            </label>
+            <button class="button" type="submit" disabled>Send booking request</button>
+            <p class="inquiry-status" id="inquiry-status" role="status" aria-live="polite"></p>
+          </form>
+          <p class="form-note" id="business-phone">WhatsApp: +254 183 653 506</p>
         </div>
       </div>
     </section>
@@ -771,5 +842,7 @@
       startSlideshow();
     }
   </script>
+  <script src="supabase-config.js"></script>
+  <script src="database.js"></script>
 </body>
 </html>
