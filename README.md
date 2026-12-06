@@ -15,3 +15,5 @@ Run `npm run dev` and open `http://127.0.0.1:8080` to preview the site. The deve
 5. To update the public content, edit the `services`, `faqs`, and `business_settings` tables in Supabase. Review submitted requests in the Supabase dashboard; the public website cannot read or edit customer inquiries.
 
 The checked-in config contains the public Supabase project URL and publishable key; these are intended for browser use. Never put a secret key, service-role key, or database password in the config. Run the schema against the configured project to enable live content and inquiry submissions. If Supabase is unreachable, the site keeps its original page content and displays a status message instead of silently claiming that a request was saved.
+
+Visitors can also open a prefilled WhatsApp message from the inquiry form. They must press Send in WhatsApp; this option does not save the request to Supabase. The separate booking form submission continues to save requests in the `inquiries` table.

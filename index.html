@@ -292,6 +292,8 @@
     .inquiry h3 { margin-bottom: 8px; font-size: 28px; }
     .inquiry > p { margin-bottom: 24px; color: #697267; font-size: 13px; line-height: 1.7; }
     .inquiry .button { width: 100%; }
+    .button--whatsapp { border-color: var(--forest); background: transparent; color: var(--forest); }
+    .button--whatsapp:hover { background: var(--forest); color: #fff; }
     .form-note { margin: 13px 0 0; color: #788073; font-size: 12px; line-height: 1.6; }
     .database-status { margin: 0 0 22px; padding: 12px 14px; border-left: 2px solid var(--gold); background: rgba(255,255,255,.55); color: #53604f; font-size: 13px; line-height: 1.6; }
     .inquiry-form { display: grid; gap: 15px; }
@@ -719,6 +721,8 @@
               <textarea id="inquiry-message" name="message" minlength="5" maxlength="2000" required></textarea>
             </label>
             <button class="button" type="submit" disabled>Send booking request</button>
+            <a class="button button--whatsapp" id="whatsapp-inquiry-link" href="https://wa.me/254183653506" target="_blank" rel="noopener noreferrer">Continue on WhatsApp <span class="arrow">↗</span></a>
+            <p class="form-note">WhatsApp opens with your details. Tap Send there; this option does not save your request to the website.</p>
             <p class="inquiry-status" id="inquiry-status" role="status" aria-live="polite"></p>
           </form>
           <p class="form-note" id="business-phone">WhatsApp: +254 183 653 506</p>

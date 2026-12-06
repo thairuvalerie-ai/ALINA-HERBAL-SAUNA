@@ -5,6 +5,8 @@
   const inquiryStatus = document.getElementById("inquiry-status");
   const submitButton = inquiryForm.querySelector('button[type="submit"]');
   const serviceSelect = document.getElementById("inquiry-service");
+  const whatsappInquiryLink = document.getElementById("whatsapp-inquiry-link");
+  let whatsappPhone = "254183653506";
 
   function showDatabaseStatus(message) {
     databaseStatus.textContent = message;
@@ -46,6 +48,27 @@
   function makeWhatsAppUrl(phone, message) {
     return `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
   }
+
+  function makeInquiryMessage(formData) {
+    const preferredDate = formData.get("preferredDate");
+    return [
+      "Hello ALINA, I'd like to make a booking or ask a question.",
+      `Name: ${String(formData.get("customerName")).trim()}`,
+      `Phone: ${String(formData.get("phone")).trim()}`,
+      `Service or question: ${String(formData.get("service"))}`,
+      ...(preferredDate ? [`Preferred visit date: ${String(preferredDate)}`] : []),
+      `Message: ${String(formData.get("message")).trim()}`
+    ].join("\n");
+  }
+
+  whatsappInquiryLink.addEventListener("click", (event) => {
+    if (!inquiryForm.reportValidity()) {
+      event.preventDefault();
+      return;
+    }
+
+    whatsappInquiryLink.href = makeWhatsAppUrl(whatsappPhone, makeInquiryMessage(new FormData(inquiryForm)));
+  });
 
   function renderServices(services, whatsappPhone) {
     if (!/^\d{8,15}$/.test(whatsappPhone)) {
@@ -117,6 +140,7 @@
       throw new Error("The map link in business_settings must use HTTPS.");
     }
 
+    whatsappPhone = settings.whatsapp_phone;
     document.getElementById("business-location").textContent = settings.location;
     document.getElementById("business-map-link").href = mapUrl.href;
     document.getElementById("business-hours").textContent = `${settings.weekday_hours}\n${settings.saturday_hours}`;
@@ -235,6 +259,8 @@
     }
   }
 
+  setDateMinimum();
+
   let baseUrl;
   try {
     baseUrl = getDatabaseUrl();
@@ -244,7 +270,6 @@
     return;
   }
 
-  setDateMinimum();
   inquiryForm.addEventListener("submit", (event) => sendInquiry(baseUrl, event));
   submitButton.disabled = false;
   loadContent(baseUrl).catch((error) => {
