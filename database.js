@@ -131,7 +131,7 @@
     whatsappPhone = settings.whatsapp_phone;
     document.getElementById("business-location").textContent = settings.location;
     document.getElementById("business-map-link").href = mapUrl.href;
-    document.getElementById("business-hours").textContent = `${settings.weekday_hours}\n${settings.saturday_hours}`;
+    document.getElementById("business-hours").textContent = `${settings.weekday_hours}\n${settings.saturday_hours}\nSunday: 7:00 am–9:00 pm`;
     document.getElementById("business-phone").textContent = `WhatsApp: ${settings.phone_display}`;
 
     document.querySelectorAll('a[href*="wa.me/"]').forEach((link) => {
