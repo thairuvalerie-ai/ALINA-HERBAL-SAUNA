@@ -301,7 +301,6 @@
     .inquiry-form input, .inquiry-form select, .inquiry-form textarea { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid var(--sand); border-radius: 0; background: var(--paper); color: var(--ink); font: 14px var(--sans); }
     .inquiry-form textarea { min-height: 104px; resize: vertical; }
     .inquiry-form input:focus, .inquiry-form select:focus, .inquiry-form textarea:focus { outline: 2px solid var(--moss); outline-offset: 2px; }
-    .inquiry-form button:disabled { cursor: not-allowed; opacity: .6; transform: none; }
     .inquiry-status { min-height: 1em; margin: 0 !important; color: var(--forest) !important; }
     .service-items { display: grid; }
     .service-item--database { align-items: center; }
@@ -720,9 +719,8 @@
             <label for="inquiry-message">Message
               <textarea id="inquiry-message" name="message" minlength="5" maxlength="2000" required></textarea>
             </label>
-            <button class="button" type="submit" disabled>Send booking request</button>
-            <a class="button button--whatsapp" id="whatsapp-inquiry-link" href="https://wa.me/254183653506" target="_blank" rel="noopener noreferrer">Continue on WhatsApp <span class="arrow">↗</span></a>
-            <p class="form-note">WhatsApp opens with your details. Tap Send there; this option does not save your request to the website.</p>
+            <button class="button button--whatsapp" type="submit">Send via WhatsApp <span class="arrow">↗</span></button>
+            <p class="form-note">WhatsApp opens with your details. Review the message and tap Send to contact ALINA.</p>
             <p class="inquiry-status" id="inquiry-status" role="status" aria-live="polite"></p>
           </form>
           <p class="form-note" id="business-phone">WhatsApp: +254 183 653 506</p>

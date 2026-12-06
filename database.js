@@ -3,9 +3,7 @@
   const databaseStatus = document.getElementById("database-status");
   const inquiryForm = document.getElementById("inquiry-form");
   const inquiryStatus = document.getElementById("inquiry-status");
-  const submitButton = inquiryForm.querySelector('button[type="submit"]');
   const serviceSelect = document.getElementById("inquiry-service");
-  const whatsappInquiryLink = document.getElementById("whatsapp-inquiry-link");
   let whatsappPhone = "254183653506";
 
   function showDatabaseStatus(message) {
@@ -24,17 +22,15 @@
     return url.origin;
   }
 
-  async function requestTable(baseUrl, table, query, options) {
+  async function requestTable(baseUrl, table, query) {
     const url = new URL(`/rest/v1/${table}`, baseUrl);
     if (query) {
       url.search = query;
     }
     const response = await fetch(url, {
-      ...options,
       headers: {
         apikey: config.anonKey,
-        Authorization: `Bearer ${config.anonKey}`,
-        ...(options && options.headers)
+        Authorization: `Bearer ${config.anonKey}`
       }
     });
 
@@ -60,15 +56,6 @@
       `Message: ${String(formData.get("message")).trim()}`
     ].join("\n");
   }
-
-  whatsappInquiryLink.addEventListener("click", (event) => {
-    if (!inquiryForm.reportValidity()) {
-      event.preventDefault();
-      return;
-    }
-
-    whatsappInquiryLink.href = makeWhatsAppUrl(whatsappPhone, makeInquiryMessage(new FormData(inquiryForm)));
-  });
 
   function renderServices(services, whatsappPhone) {
     if (!/^\d{8,15}$/.test(whatsappPhone)) {
@@ -219,7 +206,7 @@
     document.getElementById("inquiry-date").min = localDate;
   }
 
-  async function sendInquiry(baseUrl, event) {
+  function sendInquiryToWhatsApp(event) {
     event.preventDefault();
     inquiryStatus.textContent = "";
     if (!inquiryForm.reportValidity()) {
@@ -227,51 +214,27 @@
     }
 
     const formData = new FormData(inquiryForm);
-    const preferredDate = formData.get("preferredDate");
-    const inquiry = {
-      customer_name: String(formData.get("customerName")).trim(),
-      phone: String(formData.get("phone")).trim(),
-      service: String(formData.get("service")),
-      preferred_date: preferredDate ? String(preferredDate) : null,
-      message: String(formData.get("message")).trim()
-    };
-
-    submitButton.disabled = true;
-    submitButton.textContent = "Sending...";
-    try {
-      await requestTable(baseUrl, "inquiries", "", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Prefer: "return=minimal"
-        },
-        body: JSON.stringify(inquiry)
-      });
-      inquiryForm.reset();
-      setDateMinimum();
-      inquiryStatus.textContent = "Your request has been sent. ALINA will contact you to confirm the details.";
-    } catch (error) {
-      console.error("Could not save the inquiry to Supabase.", error);
-      inquiryStatus.textContent = "We couldn't send your request right now. Please try again or contact ALINA on WhatsApp.";
-    } finally {
-      submitButton.disabled = false;
-      submitButton.textContent = "Send booking request";
+    const whatsappWindow = window.open(makeWhatsAppUrl(whatsappPhone, makeInquiryMessage(formData)), "_blank");
+    if (!whatsappWindow) {
+      inquiryStatus.textContent = "Your browser blocked the WhatsApp tab. Allow pop-ups for this site and try again.";
+      return;
     }
+    whatsappWindow.opener = null;
+    inquiryStatus.textContent = "WhatsApp opened. Review your message and tap Send to contact ALINA.";
   }
 
   setDateMinimum();
+  inquiryForm.addEventListener("submit", sendInquiryToWhatsApp);
 
   let baseUrl;
   try {
     baseUrl = getDatabaseUrl();
   } catch (error) {
     console.error("Supabase is not configured.", error);
-    showDatabaseStatus("Database not configured. Add the public Supabase project URL and anon key to supabase-config.js to load live content and accept booking requests.");
+    showDatabaseStatus("Database not configured. Add the public Supabase project URL and anon key to supabase-config.js to load live services and FAQs.");
     return;
   }
 
-  inquiryForm.addEventListener("submit", (event) => sendInquiry(baseUrl, event));
-  submitButton.disabled = false;
   loadContent(baseUrl).catch((error) => {
     console.error("Could not load website content from Supabase.", error);
     showDatabaseStatus("Live content could not be loaded. The website's saved content is still shown.");
