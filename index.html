@@ -230,23 +230,11 @@
     .ritual-card p { max-width: 280px; margin-bottom: 0; color: rgba(255,255,255,.88); font-size: 13px; line-height: 1.65; }
 
     .services { padding: 104px 0 112px; background: #fff; }
-    .service-grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
-    .service-grid > section:nth-child(1) { order: 1; }
-    .service-grid > section:nth-child(2) { order: 2; }
-    .service-grid > section:nth-child(3) { order: 3; }
-    .service-grid > section:nth-child(4) { order: 4; }
-    .service-group { display: grid; grid-template-columns: 1fr 1fr; min-height: 330px; align-items: stretch; overflow: hidden; border: 1px solid var(--sand); background: var(--paper); }
-    .service-group:nth-child(even) .service-copy { order: 1; }
-    .service-group:nth-child(even) .service-media { order: 2; }
+    .service-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .service-group { display: flex; min-height: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--sand); background: var(--paper); }
     .service-copy { padding: 28px 30px 18px; background: #fff; }
-    .service-group:nth-child(even) .service-copy { background: var(--forest); color: #fff; }
-    .service-group:nth-child(even) .service-copy h3,
-    .service-group:nth-child(even) .service-copy strong { color: #fff; }
-    .service-group:nth-child(even) .service-copy .service-item { border-color: rgba(255,255,255,.25); }
-    .service-group:nth-child(even) .service-copy .service-item span,
-    .service-group:nth-child(even) .service-copy .enquire-link { color: #dcecdf; }
-    .service-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; min-height: 330px; padding: 8px; background: var(--cream); }
-    .service-media img { height: 100%; min-height: 220px; }
+    .service-media { display: grid; height: 250px; grid-template-columns: 1fr; min-height: 0; padding: 0; background: var(--cream); }
+    .service-media img { height: 100%; min-height: 0; }
     .service-media--single { grid-template-columns: 1fr; }
     .service-group h3 { margin-bottom: 9px; font-size: 25px; }
     .service-detail-photo { display: block; width: 220px; max-width: 100%; height: 300px; margin: 14px auto 18px; object-fit: cover; }
@@ -386,12 +374,9 @@
       .ritual-grid { grid-template-columns: 1fr; }
       .ritual-card { min-height: 310px; }
       .service-grid { grid-template-columns: 1fr; }
-      .service-group { grid-template-columns: 1fr; min-height: auto; }
-      .service-group:nth-child(even) .service-copy { order: 2; }
-      .service-group:nth-child(even) .service-media { order: 1; }
+      .service-group { min-height: 0; }
       .service-copy { padding: 24px 22px 16px; }
-      .service-media { min-height: 260px; }
-      .service-media img { min-height: 250px; }
+      .service-media { height: 240px; min-height: 240px; }
       .after-sauna { padding: 25px 20px; }
       .after-sauna-heading { align-items: flex-start; flex-direction: column; }
       .refreshment-grid { grid-template-columns: 1fr; }
@@ -550,6 +535,9 @@
             </div>
           </section>
           <section class="service-group" aria-labelledby="massage-prices">
+            <div class="service-media service-media--single">
+              <img src="assets/back-massage.jpg" alt="Oil being poured onto a guest's back before a massage">
+            </div>
             <div class="service-copy">
               <h3 id="massage-prices">Massage</h3>
               <div class="service-items" data-service-list="massage">
@@ -558,17 +546,10 @@
                 <div class="service-item" data-service="leg-massage"><strong>Leg massage</strong><span>KSh 500</span></div>
               </div>
             </div>
-            <div class="service-media">
-              <img src="assets/back-massage.jpg" alt="Oil being poured onto a guest's back before a massage">
-              <img src="assets/leg-massage.jpg" alt="A therapist massaging a guest's legs">
-            </div>
           </section>
           <section class="service-group" aria-labelledby="body-prices">
-            <div class="service-media">
+            <div class="service-media service-media--single">
               <img src="assets/body-scrub.jpg" alt="A sugar scrub being applied to skin">
-              <img src="assets/herbal-wrap.jpg" alt="A back treatment with scrub and cloth">
-              <img src="assets/detox.jpg" alt="A cucumber, citrus and mint detox drink">
-              <img src="assets/body-treatment.jpg" alt="A therapist performs a massage using oils">
             </div>
             <div class="service-copy">
               <h3 id="body-prices">Body treatments</h3>
@@ -580,6 +561,9 @@
             </div>
           </section>
           <section class="service-group" aria-labelledby="care-prices">
+            <div class="service-media service-media--single">
+              <img src="assets/facial-treatment.jpg" alt="A facial cleansing treatment in progress">
+            </div>
             <div class="service-copy">
               <h3 id="care-prices">Personal care &amp; checks</h3>
               <div class="service-items" data-service-list="care">
@@ -588,10 +572,6 @@
                 <div class="service-item" data-service="blood-pressure-check"><strong>Blood pressure check</strong><a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20pressure%20check." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div>
                 <div class="service-item" data-service="blood-sugar-measurement"><strong>Blood sugar measurement</strong><a class="enquire-link" href="https://wa.me/254183653506?text=Hello%20ALINA%2C%20please%20share%20the%20price%20and%20availability%20for%20a%20blood%20sugar%20measurement." target="_blank" rel="noopener noreferrer">Enquire on WhatsApp ↗</a></div>
               </div>
-            </div>
-            <div class="service-media">
-              <img src="assets/facial-treatment.jpg" alt="A facial cleansing treatment in progress">
-              <img src="assets/pedicure.jpg" alt="A technician providing a pedicure">
             </div>
           </section>
         </div>
